@@ -36,3 +36,6 @@ https://www.bilibili.com/video/BV1Fr84zKEma/
 
 #### 3. 小智AI MCP_ENDPOINT 接入点获取演示:
 https://www.bilibili.com/video/BV1Jq8szFEhF/
+
+#### 4. esp32 arduino 入门视频教程:
+https://www.bilibili.com/video/BV1RM4y1a7J5/
