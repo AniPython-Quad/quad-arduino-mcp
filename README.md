@@ -20,12 +20,21 @@
  - xiaozhi-mcp (by toddpan 1.0.0)
 
 ### 需要修改的地方:  
+
+#### 1. 修改文件夹名称
+如果是从 `github` 或 `gitee` 下载 `zip` 包代码, 解压后的文件夹名称可能是 `quad-arduino-mcp-master`  
+必须把 `quad-arduino-mcp-master` 重命名为 `quad-arduino-mcp`  
+目录名 `quad-arduino-mcp` 与 `arduino` 主文件名 `quad-arduino-mcp.ino` 保持一致  
+`arduino` 才能正确识别  
+
+#### 2. 修改 `quad-arduino-mcp.ino`
 ```C++
-// main.cpp
+// quad-arduino-mcp.ino
 const char* WIFI_SSID = "您的wifi名称";  
 const char* WIFI_PASS = "您的wifi密码";  
-const char* MCP_ENDPOINT = "wss://api.xiaozhi.me/mcp/?token=<您的小智MCP接入点token>";  
+const char* MCP_ENDPOINT = "ws://api.xiaozhi.me/mcp/?token=<您的小智MCP接入点token>";  
 ```
+
 
 ### 补充:  
 #### 1. 小智AI官网: https://xiaozhi.me/    
